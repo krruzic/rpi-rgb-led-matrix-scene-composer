@@ -1,4 +1,3 @@
-```markdown
 # rpi-rgb-led-matrix-scene-composer
 
 A high-level scene-based rendering engine for RGB LED matrices on Raspberry Pi.
@@ -340,7 +339,6 @@ display = PioMatterDisplayTarget(
 ## License
 
 MIT
-```
 
 ## Credits
 - Code found here: https://github.com/fredrikolis/rpi-rgb-led-matrix-scene-composer, repo is gone or something so ripped from pypi
