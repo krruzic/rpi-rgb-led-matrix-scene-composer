@@ -338,7 +338,7 @@ display = PioMatterDisplayTarget(
 
 ## License
 
-MIT
+[MIT](LICENSE)
 
 ## Credits
 - Code found here: https://github.com/fredrikolis/rpi-rgb-led-matrix-scene-composer, repo is gone or something so ripped from pypi
